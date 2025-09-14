@@ -1,0 +1,55 @@
+body{
+    font-family: arial, sans serif;
+    color: black;
+    background-color: #ffffff;
+    margin: 0;
+    padding: 0;
+}
+
+header{
+    background-color: rgb(246, 228, 206);
+    color: rgb(136, 38, 38);
+    padding: 20px;
+    text-align: center;
+    margin: 10px;
+    border-radius: 5px;
+    
+}
+
+header h1{
+    font-size: 100px;
+    margin: 0px;
+}
+
+header p{
+    font-size: 25px;
+    margin: 0px;
+}
+
+.content{
+    padding: 20px;
+    margin-top: -20px;
+    max-width: auto;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif
+}
+
+.menu{
+    background-color: rgb(211, 180, 211);
+    position: relative;
+    padding: 10px;
+}
+
+.menu img{
+position: absolute;
+    bottom: 0px;
+    right: 0px;
+    width: 194px;
+    margin: auto;
+}
+
+
+.menu li{
+    font-size:25px;
+    padding: 0px;
+    list-style-type: circle;
+}
